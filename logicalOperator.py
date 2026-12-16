@@ -39,3 +39,25 @@ has_insurance=True
 result=age>=18 and has_license and has_insurance
 
 print(f" He is eligible to Drive the vehicle : {result}")
+
+
+
+
+print("\n\n")
+
+has_license=True
+has_space=True
+has_experience=False
+
+can_sell_regular_pet=(has_license or has_experience) and has_space
+can_sell_exotic_pet=has_license and has_experience and has_space
+cannot_sell_any_pet=(not has_license and not has_experience) or not has_space
+
+
+can_sell_regular_pet=True
+can_sell_exotic_pet=False
+cannot_sell_any_pet=False
+
+print("can sell regular pet:", can_sell_regular_pet)
+print("can sell exotic pet:", can_sell_exotic_pet)
+print("cannot sell any pet:", cannot_sell_any_pet)
