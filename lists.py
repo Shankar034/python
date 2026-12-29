@@ -27,3 +27,8 @@ for price in prices:
 for i, item in enumerate(cart, start=1):
     print(i, item)
 print(cart)
+
+
+my_list = [1, 2, "three", True]
+
+length = len(my_list)

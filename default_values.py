@@ -28,6 +28,8 @@ def FizzBuzz(number):
         print("Fizz")
     elif number%7 ==0:
         print("Buzz")
+    elif "3" in str(number) and (number%7!=0 or number%3!=0):
+        print("Almost Fizz")
     else:
         return str(number)
 
