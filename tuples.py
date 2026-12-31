@@ -41,3 +41,17 @@ print( a -b)
 #in exactly one of them
 
 print(a ^ b)
+
+
+#Read-Only ordered collection of elements. Unlike lists, once created, tuples cannot be modified.
+
+fruits = ("apple", "banana", "cherry")
+colors = "red", "green", "blue"
+
+first_fruit = fruits[0]
+
+#tuple with a single element needs a trailing comma
+
+single_item = ("apple",) #This is a tuple
+not_a_tuple = ("apple")  #This is a string
+

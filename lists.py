@@ -32,3 +32,54 @@ print(cart)
 my_list = [1, 2, "three", True]
 
 length = len(my_list)
+
+
+
+#List Basics
+
+lst1= [1, 2]
+lst2 = [3, 4]
+lst1.append(lst2)
+print(lst1)
+
+
+my_list = ["orange", "banana", "apple"]
+my_list.append("strawberry")
+print(my_list)
+
+
+my_list1=[1, 2, 3, 4, 5]
+my_list1.clear()
+print(my_list1)
+
+
+my_list2 =[1, 9, 2, 5, 3]
+my_list2.sort()
+print(my_list2)
+
+
+
+#Merge
+
+list1 = [1, 4, 2]
+list2 = [2, 5, 9]
+
+def merge(list1, list2):
+    res =[]
+    for i in range(len(list1)):
+        res.append(list1[i])
+    for j in range(len(list2)):
+        res.append(list2[j])
+    res.sort()
+    return res
+
+print(merge(list1,list2))
+
+
+def reverse(lst):
+    res =[]
+    for i in range(len(lst)):
+        res.append(lst[len(lst)-i-1])
+    return res
+
+print(reverse(list1))
