@@ -10,3 +10,13 @@ for word in words:
         print(word)
 
 
+#New list containing words longer than 5
+
+lst = input().split(",")
+
+list1= []
+
+for item in lst:
+    if len(item) > 5:
+        list1.append(item)
+print(list1)
